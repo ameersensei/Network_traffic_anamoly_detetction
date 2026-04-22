@@ -1,0 +1,19 @@
+#EDA - Exploratory data analysis
+#--------------------------------
+pandas
+
+numpy
+
+seaborn
+
+matplotlib
+
+#model-framework
+#--------------------
+scikit-learn
+
+
+#model-app
+#----------
+fastapi
+
